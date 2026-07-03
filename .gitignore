@@ -1,0 +1,98 @@
+# ----------------------------------------------------------------------
+# ShopPilot Monorepo Global .gitignore
+# ----------------------------------------------------------------------
+
+# =========================
+# 1. Node / JavaScript
+# =========================
+node_modules/
+npm-debug.log
+yarn-error.log
+yarn-debug.log
+pnpm-debug.log
+lerna-debug.log
+.pnp
+.pnp.js
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# =========================
+# 2. Build / Output
+# =========================
+dist/
+build/
+out/
+.next/
+.nuxt/
+public/build/
+.cache/
+.parcel-cache/
+
+# =========================
+# 3. Environment Variables
+# =========================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# =========================
+# 4. React Native / Expo
+# =========================
+# Expo
+.expo/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+
+# Android
+Shop-Pilot/android/.gradle/
+Shop-Pilot/android/build/
+Shop-Pilot/android/app/build/
+Shop-Pilot/android/app/.cxx/
+Shop-Pilot/android/local.properties
+Shop-Pilot/android/keystore.properties
+Shop-Pilot/android/app/build.gradle.local
+
+# iOS
+Shop-Pilot/ios/Pods/
+Shop-Pilot/ios/build/
+Shop-Pilot/ios/*.xcworkspace/xcuserdata
+Shop-Pilot/ios/*.xcodeproj/project.xcworkspace/xcuserdata
+Shop-Pilot/ios/DerivedData/
+Shop-Pilot/ios/.symlinks
+
+# React Native
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+android/app/build/
+android/app/app-release.apk
+
+# =========================
+# 5. IDE / Editor / System Files
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/
+.cursor/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.swo
+
+# =========================
+# 6. Coverage & Testing
+# =========================
+coverage/
+.nyc_output/
+cypress/videos/
+cypress/screenshots/
